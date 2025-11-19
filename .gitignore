@@ -1,0 +1,38 @@
+# Package build outputs
+*.pkg.tar*
+*.pkg.tar.zst
+*.src.tar.gz
+*.log
+
+# Source archives
+*.tar.gz
+*.tar.xz
+*.zip
+*.tar.bz2
+
+# Build directories
+src/
+pkg/
+
+# Temporary files
+*~
+
+# Package manager caches
+.viminfo
+.directory
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local configuration (if any)
+local.conf
+config.mk
+
+# Temporary files from scripts
+tmp/
+temp/
